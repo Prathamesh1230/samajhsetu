@@ -1,0 +1,104 @@
+{
+  "id": "electricity-notice-001",
+  "isFictional": true,
+  "category": "electricity",
+  "issuer": {
+    "en": "State Electricity Distribution Board (Fictional Demo Notice)",
+    "mr": "राज्य वीज वितरण मंडळ (काल्पनिक डेमो नोटीस)",
+    "hi": "राज्य बिजली वितरण बोर्ड (काल्पनिक डेमो नोटिस)"
+  },
+  "title": {
+    "en": "Electricity Bill Payment Notice",
+    "mr": "वीज बिल भरण्याची नोटीस",
+    "hi": "बिजली बिल भुगतान नोटिस"
+  },
+  "consumerRef": "DEMO-MH-2026-4091",
+  "facts": {
+    "action": {
+      "key": "pay_electricity_bill",
+      "en": "Pay the electricity bill before the deadline",
+      "mr": "मुदतीपूर्वी वीज बिल भरणे",
+      "hi": "अंतिम तारीख से पहले बिजली का बिल भरना"
+    },
+    "amount": {
+      "value": 1280,
+      "currency": "INR",
+      "formatted": "₹1,280"
+    },
+    "deadline": {
+      "iso": "2026-12-05",
+      "day": 5,
+      "month": 12,
+      "monthName": "December",
+      "year": 2026,
+      "formatted": {
+        "en": "5 December 2026",
+        "mr": "5 डिसेंबर 2026",
+        "hi": "5 दिसंबर 2026"
+      }
+    },
+    "lateFee": {
+      "value": 50,
+      "currency": "INR",
+      "formatted": "₹50"
+    }
+  },
+  "lines": [
+    {
+      "id": "action",
+      "factKey": "action",
+      "label": {
+        "en": "Required Action",
+        "mr": "आवश्यक कृती",
+        "hi": "ज़रूरी काम"
+      },
+      "text": {
+        "en": "Required Action: Pay the electricity bill before the deadline.",
+        "mr": "आवश्यक कृती: अंतिम तारखेपूर्वी वीज बिल भरावे.",
+        "hi": "ज़रूरी काम: अंतिम तारीख से पहले बिजली का बिल भरें।"
+      }
+    },
+    {
+      "id": "amount",
+      "factKey": "amount",
+      "label": {
+        "en": "Bill Amount",
+        "mr": "बिल रक्कम",
+        "hi": "बिल की राशि"
+      },
+      "text": {
+        "en": "Electricity Bill Amount: ₹1,280",
+        "mr": "वीज बिल रक्कम: ₹1,280",
+        "hi": "बिजली बिल राशि: ₹1,280"
+      }
+    },
+    {
+      "id": "deadline",
+      "factKey": "deadline",
+      "label": {
+        "en": "Payment Deadline",
+        "mr": "अंतिम तारीख",
+        "hi": "अंतिम तारीख"
+      },
+      "text": {
+        "en": "Payment Deadline: 5 December 2026",
+        "mr": "बिल भरण्याची अंतिम तारीख: 5 डिसेंबर 2026",
+        "hi": "बिल भरने की अंतिम तारीख: 5 दिसंबर 2026"
+      }
+    },
+    {
+      "id": "late_fee",
+      "factKey": "lateFee",
+      "label": {
+        "en": "Late Fee",
+        "mr": "उशिरा शुल्क",
+        "hi": "विलंब शुल्क"
+      },
+      "text": {
+        "en": "Late Fee after 5 December 2026: ₹50",
+        "mr": "5 डिसेंबर 2026 नंतर उशिरा शुल्क: ₹50",
+        "hi": "5 दिसंबर 2026 के बाद विलंब शुल्क: ₹50"
+      }
+    }
+  ]
+}
